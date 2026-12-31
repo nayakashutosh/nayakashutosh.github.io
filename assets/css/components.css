@@ -3,19 +3,7 @@
                     Projects · Writing · Edu · Contact · Lightbox
    ══════════════════════════════════════════════ */
 
-/* ── TOP UTILITY BAR ── */
-.util-bar {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  z-index: 200;
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  padding: 0.55rem 4rem;
-  background: var(--bg);
-  border-bottom: 1px solid var(--rule);
-  transition: background 0.35s, border-color 0.35s;
-}
+/* ── THEME TOGGLE ── */
 .theme-btn {
   width: 28px; height: 28px;
   border-radius: 50%;
@@ -33,7 +21,7 @@
 /* ── NAV ── */
 nav {
   position: fixed;
-  top: 36px; left: 0; right: 0;
+  top: 0; left: 0; right: 0;
   z-index: 100;
   display: flex;
   justify-content: space-between;
@@ -55,7 +43,7 @@ nav.scrolled { border-color: var(--rule); }
   text-decoration: none;
   letter-spacing: 0.01em;
 }
-.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links { display: flex; gap: 2rem; list-style: none; margin-left: auto; margin-right: 1.5rem; }
 .nav-links a {
   font-size: 0.72rem;
   letter-spacing: 0.12em;
@@ -473,3 +461,11 @@ footer p { font-size: 0.71rem; color: var(--muted); }
   .beyond-grid { grid-template-columns: 1fr; }
   .about-quick { margin-top: 2rem; }
 }
+
+/* ── INLINE LINKS (thesis, publication) ── */
+.thesis-meta a, .pub-meta a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.thesis-meta a:hover, .pub-meta a:hover { color: var(--ink); }
+[data-theme="dark"] .thesis-meta a, [data-theme="dark"] .pub-meta a { color: var(--ink); }
+
+/* ── MOBILE NAV ── */
+@media (max-width: 1150px) { .nav-links { display: none; } }

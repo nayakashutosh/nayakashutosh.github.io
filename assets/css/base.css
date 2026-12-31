@@ -59,7 +59,7 @@ section { padding: 5.5rem 4rem; border-top: 1px solid var(--rule); transition: b
 
 /* ── RESPONSIVE ── */
 @media (max-width: 768px) {
-  .util-bar, nav, section, #hero, footer { padding-left: 1.4rem; padding-right: 1.4rem; }
+  nav, section, #hero, footer { padding-left: 1.4rem; padding-right: 1.4rem; }
   nav { padding-top: 0.9rem; padding-bottom: 0.9rem; }
   .about-grid, .writing-grid, .cert-grid, .projects-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr; }
