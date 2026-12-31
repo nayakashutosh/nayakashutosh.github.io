@@ -56,18 +56,3 @@ section { padding: 5.5rem 4rem; border-top: 1px solid var(--rule); transition: b
   from { opacity: 0; transform: translateY(20px); }
   to   { opacity: 1; transform: translateY(0); }
 }
-
-/* ── RESPONSIVE ── */
-@media (max-width: 768px) {
-  nav, section, #hero, footer { padding-left: 1.4rem; padding-right: 1.4rem; }
-  nav { padding-top: 0.9rem; padding-bottom: 0.9rem; }
-  .about-grid, .writing-grid, .cert-grid, .projects-grid { grid-template-columns: 1fr; }
-  .skills-grid { grid-template-columns: 1fr; }
-  .skill-block { border-right: none; }
-  .skill-block:nth-last-child(-n+3) { border-bottom: 1px solid var(--rule); }
-  .skill-block:last-child { border-bottom: none; }
-  .exp-item, .edu-item { grid-template-columns: 1fr; gap: 0.3rem; }
-  .thesis-highlights { grid-template-columns: 1fr; }
-  footer { flex-direction: column; gap: 0.3rem; text-align: center; }
-  .nav-links { display: none; }
-}

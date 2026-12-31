@@ -467,5 +467,28 @@ footer p { font-size: 0.71rem; color: var(--muted); }
 .thesis-meta a:hover, .pub-meta a:hover { color: var(--ink); }
 [data-theme="dark"] .thesis-meta a, [data-theme="dark"] .pub-meta a { color: var(--ink); }
 
-/* ── MOBILE NAV ── */
-@media (max-width: 1150px) { .nav-links { display: none; } }
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  nav, section, #hero, footer { padding-left: 1.4rem; padding-right: 1.4rem; }
+  nav { padding-top: 0.9rem; padding-bottom: 0.9rem; }
+  .about-grid, .writing-grid, .cert-grid, .projects-grid { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: 1fr; }
+  .skill-block { border-right: none; }
+  .skill-block:nth-last-child(-n+3) { border-bottom: 1px solid var(--rule); }
+  .skill-block:last-child { border-bottom: none; }
+  .exp-item, .edu-item { grid-template-columns: 1fr; gap: 0.3rem; }
+  .thesis-highlights { grid-template-columns: 1fr; }
+  footer { flex-direction: column; gap: 0.3rem; text-align: center; }
+}
+
+/* ── SMALL SCREENS ── */
+.hero-links { flex-wrap: wrap; }
+@media (max-width: 1150px) {
+  nav { flex-wrap: wrap; row-gap: 0.6rem; }
+  .nav-links { order: 3; width: 100%; margin: 0; gap: 1.4rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+}
+@media (max-width: 768px) {
+  .about-grid, .skills-grid, .contact-inner, .beyond-grid { grid-template-columns: minmax(0, 1fr); }
+  .contact-link { overflow-wrap: anywhere; }
+  section { scroll-margin-top: 6rem; }
+}
